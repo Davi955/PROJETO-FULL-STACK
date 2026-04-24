@@ -1,0 +1,169 @@
+:root {
+  --verde: #0f5132;
+  --verde-claro: #198754;
+  --preto: #0b0b0b;
+  --cinza: #f5f5f5;
+}
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: var(--cinza);
+}
+
+/* HEADER */
+.header {
+  background: #009537;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.header input {
+  flex: 1;
+  max-width: 600px;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+}
+
+/* NAV */
+.nav {
+  background: #111;
+  padding: 14px 40px;
+  display: flex;
+  gap: 40px;
+}
+
+.nav a {
+  color: #e2e0e0;
+  text-decoration: none;
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 0%;
+  background: #009537;
+  bottom: -5px;
+  left: 0;
+  transition: 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* HEADER OFERTA */
+.ofertas-header {
+  background: #009537;
+  border-radius: 10px;
+  margin: 10px 40px 0 40px; /* DIMINUÍDO */
+  padding: 20px; /* DIMINUÍDO */
+}
+
+.ofertas-header h2 {
+  color: #ffffff;
+  margin: 0;
+}
+
+/* SEÇÕES */
+.section {
+  padding: 25px 40px; /* DIMINUÍDO */
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* MAIS COLUNAS = CARDS MENORES */
+  gap: 20px; /* MENOS ESPAÇO */
+}
+
+.ofertas {
+  grid-template-columns: repeat(5, 1fr); /* MAIS COMPACTO */
+}
+
+/* CARD */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px; /* MENOR */
+  transition: 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+}
+
+/* TEXTO */
+.nome {
+  margin: 10px 0;
+  font-size: 14px;
+}
+
+.preco-antigo {
+  text-decoration: line-through;
+  color: #999;
+  font-size: 12px;
+}
+
+.preco {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--verde);
+}
+
+/* BADGE */
+.badge {
+  background: #c7f000;
+  padding: 5px 8px;
+  font-size: 11px;
+  margin-bottom: 5px;
+}
+
+/* BOTÃO */
+.btn {
+  margin-top: 10px;
+  padding: 12px;
+  border: none;
+  background: #009537;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #015f23;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--preto);
+  color: white;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ofertas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

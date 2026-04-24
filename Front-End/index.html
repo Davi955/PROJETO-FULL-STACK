@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zona Esportiva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <h1>ZONA ESPORTIVA</h1>
+
+  <input 
+    type="text" 
+    placeholder="Buscar produtos, marcas..." 
+    id="searchInput"
+    class="search"
+  >
+</header>
+
+<nav class="nav">
+  <a href="#ofertas">Ofertas do Dia</a>
+  <a href="#vendidos">Mais Vendidos</a>
+  <a href="#lancamentos">Lançamentos</a>
+</nav>
+
+<!-- HEADER OFERTAS -->
+<section class="ofertas-header">
+  <h2>⏱ OFERTAS DO DIA</h2>
+</section>
+
+<!-- CARDS OFERTAS -->
+<section id="ofertas" class="section">
+  <div class="grid ofertas" id="ofertas-container"></div>
+</section>
+
+<!-- MAIS VENDIDOS -->
+<section id="vendidos" class="section">
+  <h2>🔥 MAIS VENDIDOS</h2>
+  <div class="grid" id="vendidos-container"></div>
+</section>
+
+<!-- LANÇAMENTOS -->
+<section id="lancamentos" class="section">
+  <h2>🚀 LANÇAMENTOS</h2>
+  <div class="grid" id="lancamentos-container"></div>
+</section>
+
+<footer>
+  <p>© Zona Esportiva</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
